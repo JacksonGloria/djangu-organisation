@@ -1,0 +1,928 @@
+
+/* =========================
+   DJANGU ORGANISATION LTD
+   Main Website Styling
+========================= */
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #333;
+    background-color: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    background-color: #ffffff;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #176b3a;
+}
+
+.logo span {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #555;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #198754;
+}
+
+
+/* Hero Section */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(0, 40, 20, 0.40),
+                        rgba(0, 40, 20, 0.40)),
+        url("Images/recycling-volunteers.jpg") center/cover no-repeat;
+    color: white;
+    padding: 80px 10%;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    background-color: #198754;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #116530;
+    transform: translateY(-2px);
+}
+
+/* General Sections */
+section {
+    padding: 80px 0;
+}
+
+section h2 {
+    font-size: 34px;
+    color: #176b3a;
+    margin-bottom: 25px;
+}
+
+section p {
+    font-size: 17px;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    background-color: #f7faf7;
+}
+
+.about p {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* Projects Section */
+.projects {
+    text-align: center;
+}
+
+.project-card {
+    background-color: #f4f8f4;
+    padding: 35px;
+    border-radius: 10px;
+    max-width: 750px;
+    margin: 30px auto 0;
+    border-bottom: 4px solid #198754;
+}
+
+.project-card h3 {
+    color: #176b3a;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* Impact Section */
+.impact {
+    text-align: center;
+    background-color: #eaf5ed;
+}
+
+.impact p {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Partnerships Section */
+.partners {
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.partners p {
+    max-width: 800px;
+    margin: 0 auto 25px;
+}
+
+/* Contact Section */
+.contact {
+    text-align: center;
+    background-color: #f4f8f4;
+}
+
+.contact p {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #123d27;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    header .container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+
+    section h2 {
+        font-size: 27px;
+    }
+}
+
+
+
+/* About Us Improvements */
+
+.about-intro {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+
+    @media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
+}
+
+.about-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    border-top: 4px solid #198754;
+}
+
+.about-card h3 {
+    color: #176b3a;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.about-card p {
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* Projects Section Improvements */
+
+.projects {
+    background-color: #f5f9f5;
+    text-align: center;
+}
+
+.projects-intro {
+    max-width: 800px;
+    margin: 0 auto 40px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+    border-bottom: 4px solid #198754;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: #176b3a;
+    margin-bottom: 15px;
+}
+
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* Our Impact Section */
+
+.impact {
+    background-color: #eaf5ed;
+    text-align: center;
+}
+
+.impact-intro {
+    max-width: 850px;
+    margin: 0 auto 45px;
+    line-height: 1.8;
+}
+
+.impact-card {
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+}
+
+.impact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.impact-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 5px solid #198754;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.impact-card h3 {
+    color: #176b3a;
+    margin-bottom: 12px;
+    font-size: 21px;
+}
+
+.impact-card p {
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .impact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* Partnerships and Sponsorship */
+
+.partners {
+    background-color: #f5f9f5;
+    text-align: center;
+}
+
+.partners-intro {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    line-height: 1.8;
+}
+
+.partners h3 {
+    color: #176b3a;
+    margin-bottom: 20px;
+}
+
+.support-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 35px 0;
+}
+
+.support-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 10px;
+    border-top: 5px solid #198754;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.support-card h3 {
+    color: #176b3a;
+    margin-bottom: 15px;
+    font-size: 21px;
+}
+
+.support-card p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.partnership-cta {
+    background: #176b3a;
+    color: white;
+    padding: 50px 30px;
+    border-radius: 12px;
+    margin-top: 50px;
+}
+
+.partnership-cta h3 {
+    color: white;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.partnership-cta p {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    line-height: 1.8;
+}
+
+.partnership-cta .btn {
+    display: inline-block;
+    background: white;
+    color: #176b3a;
+    padding: 14px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.partnership-cta .btn:hover {
+    background: #eaf5ed;
+    transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .support-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .support-card {
+        min-height: 160px;
+    }
+
+    .partnership-cta {
+        padding: 35px 20px;
+    }
+
+    .partnership-cta h3 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 768px) {
+    .support-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* WhatsApp Contact Button */
+
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #25D366;
+    color: white;
+    padding: 13px 25px;
+    margin: 20px 0 45px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background-color: #128C7E;
+    transform: translateY(-2px);
+}
+
+
+
+/* Djangu Organisation Logo */
+
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* Djangu Organisation Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 120px;
+    height: 85px;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* About Section - Professional Improvements */
+
+.about {
+    padding: 90px 0;
+    background-color: #f4f8f4;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 36px;
+    color: #176b3a;
+    margin-bottom: 25px;
+}
+
+.about-intro {
+    max-width: 900px;
+    margin: 0 auto 45px;
+    line-height: 1.9;
+    color: #444;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    align-items: stretch;
+}
+
+.about-card {
+    background: #ffffff;
+    padding: 35px 25px;
+    border-radius: 12px;
+    border-top: 5px solid #198754;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    transition: transform 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+}
+
+.about-card h3 {
+    color: #176b3a;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.about-card p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Projects - Clean Text-Based Layout */
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+    align-items: stretch;
+}
+
+.project-card {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 12px;
+    border-top: 5px solid #198754;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    color: #176b3a;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.project-card p {
+    color: #444;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.project-card {
+    border-top: 5px solid #198754;
+    border-bottom: none;
+}
+
+.project-card {
+    min-height: 190px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* Partnership Button */
+.partner-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #198754;
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    margin-top: 15px;
+}
+
+.partner-btn:hover {
+    background-color: #e8f5ee;
+    color: #126b40;
+    transform: translateY(-2px);
+}
+
+
+/* Improve Contact Card */
+.contact-details {
+    background: #ffffff;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Contact information */
+.contact-details p {
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+/* WhatsApp button */
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #198754;
+    color: white !important;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+/* WhatsApp Contact Button */
+.whatsapp-contact {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.whatsapp-btn {
+    display: inline-block;
+    background-color: #198754;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+    background-color: #146c43;
+}
+
+
+/* Improved Homepage Hero */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 80px 8%;
+    background:
+        url("Images/recycling-volunteers.jpg")
+        center center / cover no-repeat;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 35, 25, 0.62);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+}
+
+.hero h1 {
+    font-size: 44px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+    color: white;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    color: white;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hero-buttons .btn {
+    background: #198754;
+    color: white;
+    padding: 15px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-buttons .btn-outline {
+    background: transparent;
+    border: 2px solid white;
+}
+
+.hero-buttons a:hover {
+    opacity: 0.85;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 550px;
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+
+/* Final Homepage Refinements */
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.18;
+    max-width: 780px;
+    margin-bottom: 24px;
+}
+
+.hero p {
+    max-width: 760px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.hero-buttons .btn {
+    min-width: 190px;
+    text-align: center;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 52px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}
+
+
+/* Logo and Organisation Name */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-area img {
+    width: 85px;
+    height: auto;
+}
+
+.organisation-name {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.organisation-name span {
+    font-size: 24px;
+    font-weight: 800;
+    color: #286b57;
+    letter-spacing: 1px;
+}
+
+.organisation-name small {
+    font-size: 13px;
+    font-weight: 600;
+    color: #444;
+    letter-spacing: 1.5px;
+}
+
+@media (max-width: 768px) {
+    .organisation-name span {
+        font-size: 18px;
+    }
+
+    .organisation-name small {
+        font-size: 10px;
+    }
+
+    .logo-area img {
+        width: 60px;
+    }
+}
+
+
+/* Partner With Us Button */
+.hero-buttons a:last-child {
+    background-color: #168b68;
+    color: #ffffff;
+    border: 2px solid #168b68;
+    transition: 0.3s ease;
+}
+
+/* Hover Effect */
+.hero-buttons a:last-child:hover {
+    background-color: #116e53;
+    border-color: #116e53;
+    color: #ffffff;
+}
